@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Critical Challenges</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            padding: 60px;
+        }
+        
+        .slide-header {
+            margin-bottom: 50px;
+        }
+        
+        .slide-title {
+            font-size: 44px;
+            font-weight: 900;
+            color: #2C5F2D;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+        
+        .slide-subtitle {
+            font-size: 18px;
+            font-weight: 400;
+            color: #4A4A4A;
+            line-height: 1.5;
+        }
+        
+        .challenges-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 40px;
+            flex: 1;
+        }
+        
+        .challenge-card {
+            display: flex;
+            flex-direction: column;
+            padding: 30px;
+            background: #F9F9F9;
+            border-top: 6px solid #C1502E;
+        }
+        
+        .challenge-icon {
+            font-size: 48px;
+            color: #C1502E;
+            margin-bottom: 20px;
+        }
+        
+        .challenge-metric {
+            font-size: 36px;
+            font-weight: 900;
+            color: #C1502E;
+            line-height: 1.2;
+            margin-bottom: 10px;
+        }
+        
+        .challenge-label {
+            font-size: 14px;
+            font-weight: 700;
+            color: #2C5F2D;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+        
+        .challenge-description {
+            font-size: 15px;
+            font-weight: 400;
+            color: #4A4A4A;
+            line-height: 1.6;
+        }
+        
+        .accent-line {
+            width: 40px;
+            height: 3px;
+            background: #F4A259;
+            margin-bottom: 20px;
+        }
+        
+        .footer-bar {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #E0E0E0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .footer-text {
+            font-size: 13px;
+            color: #999999;
+        }
+        
+        .data-source {
+            font-size: 12px;
+            color: #999999;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide-header">
+            <h1 class="slide-title">Data Reveals Three Critical Challenges</h1>
+            <p class="slide-subtitle">Analysis of 195,152 farm records from the GROW-Africa database identifies key barriers to smallholder productivity</p>
+        </div>
+        
+        <div class="challenges-grid">
+            <div class="challenge-card">
+                <div class="challenge-icon">
+                    <i class="fas fa-cloud-sun"></i>
+                </div>
+                <div class="accent-line"></div>
+                <div class="challenge-metric">333%</div>
+                <div class="challenge-label">Climate Vulnerability</div>
+                <div class="challenge-description">Yield variability in Jinja, Uganda exceeds 333%, more than double the African average of 166.9%. This extreme unpredictability threatens food security and farmer livelihoods.</div>
+            </div>
+            
+            <div class="challenge-card">
+                <div class="challenge-icon">
+                    <i class="fas fa-chart-bar"></i>
+                </div>
+                <div class="accent-line"></div>
+                <div class="challenge-metric">1.49</div>
+                <div class="challenge-label">Yield Gap (ton/ha)</div>
+                <div class="challenge-description">Staple cereals (78% of plots) yield only 1.49 ton/ha, 3-5x lower than high-value crops. This represents a massive opportunity for productivity improvement.</div>
+            </div>
+            
+            <div class="challenge-card">
+                <div class="challenge-icon">
+                    <i class="fas fa-ruler-combined"></i>
+                </div>
+                <div class="accent-line"></div>
+                <div class="challenge-metric">31.1%</div>
+                <div class="challenge-label">Measurement Bias</div>
+                <div class="challenge-description">GPS-measured areas exceed farmer-reported areas by >20% in nearly one-third of plots, leading to inaccurate policy targeting and subsidy allocation.</div>
+            </div>
+        </div>
+        
+        <div class="footer-bar">
+            <div class="footer-text">Source: GROW-Africa LSMS Survey Data (2010-2018)</div>
+            <div class="data-source">147,384 cleaned records across 8 African countries</div>
+        </div>
+    </div>
+</body>
+</html>

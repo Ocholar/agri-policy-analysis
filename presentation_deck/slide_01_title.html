@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A $10M Strategy for Agricultural Resilience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            align-items: stretch;
+            overflow: hidden;
+        }
+        
+        .slide-left {
+            flex: 1;
+            background: linear-gradient(135deg, #2C5F2D 0%, #1f4620 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 80px 60px;
+            position: relative;
+        }
+        
+        .slide-left::after {
+            content: '';
+            position: absolute;
+            right: -20px;
+            top: 0;
+            bottom: 0;
+            width: 40px;
+            background: linear-gradient(90deg, rgba(193, 80, 46, 0.3) 0%, transparent 100%);
+        }
+        
+        .slide-right {
+            flex: 1;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 80px 60px;
+            position: relative;
+            border-left: 8px solid #C1502E;
+        }
+        
+        .title {
+            font-size: 56px;
+            font-weight: 900;
+            color: #FFFFFF;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .subtitle {
+            font-size: 28px;
+            font-weight: 400;
+            color: #F4A259;
+            line-height: 1.4;
+            margin-bottom: 40px;
+        }
+        
+        .divider {
+            width: 60px;
+            height: 4px;
+            background: #F4A259;
+            margin-bottom: 30px;
+        }
+        
+        .right-title {
+            font-size: 48px;
+            font-weight: 900;
+            color: #2C5F2D;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+        
+        .metrics {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .metric {
+            flex: 1;
+        }
+        
+        .metric-value {
+            font-size: 32px;
+            font-weight: 700;
+            color: #C1502E;
+            line-height: 1.2;
+        }
+        
+        .metric-label {
+            font-size: 14px;
+            font-weight: 400;
+            color: #4A4A4A;
+            margin-top: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .footer-info {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 2px solid #E0E0E0;
+        }
+        
+        .presenter {
+            font-size: 14px;
+            color: #4A4A4A;
+            margin-bottom: 8px;
+        }
+        
+        .date {
+            font-size: 14px;
+            color: #999999;
+        }
+        
+        .accent-bar {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #2C5F2D 0%, #C1502E 50%, #F4A259 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide-left">
+            <div class="divider"></div>
+            <h1 class="title">A $10M Strategy for Agricultural Resilience and Productivity</h1>
+            <p class="subtitle">Data-Driven Insights for Targeted Intervention</p>
+        </div>
+        
+        <div class="slide-right">
+            <h2 class="right-title">Transforming Smallholder Agriculture Across Africa</h2>
+            
+            <div class="metrics">
+                <div class="metric">
+                    <div class="metric-value">100,000</div>
+                    <div class="metric-label">Farmers</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">3</div>
+                    <div class="metric-label">Years</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">$10M</div>
+                    <div class="metric-label">Investment</div>
+                </div>
+            </div>
+            
+            <div class="footer-info">
+                <div class="presenter">Agricultural Policy Analysis</div>
+                <div class="date">November 9, 2025</div>
+            </div>
+        </div>
+        
+        <div class="accent-bar"></div>
+    </div>
+</body>
+</html>

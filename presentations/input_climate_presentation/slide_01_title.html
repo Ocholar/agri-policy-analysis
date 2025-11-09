@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Use Efficiency & Climate Vulnerability</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: linear-gradient(135deg, #2C5F2D 0%, #1f4620 50%, #C1502E 100%);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px 60px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .slide-container::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 400px;
+            height: 400px;
+            background: rgba(244, 162, 89, 0.15);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        
+        .slide-container::after {
+            content: '';
+            position: absolute;
+            bottom: -100px;
+            left: -100px;
+            width: 500px;
+            height: 500px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        
+        .content-left {
+            flex: 0.6;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .content-right {
+            flex: 0.4;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .main-title {
+            font-size: 56px;
+            font-weight: 900;
+            color: #FFFFFF;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        .subtitle {
+            font-size: 24px;
+            font-weight: 400;
+            color: #F4A259;
+            line-height: 1.4;
+            margin-bottom: 40px;
+        }
+        
+        .accent-bar {
+            width: 80px;
+            height: 4px;
+            background: #F4A259;
+            margin-bottom: 30px;
+        }
+        
+        .metrics-box {
+            background: rgba(255, 255, 255, 0.1);
+            border-left: 6px solid #F4A259;
+            padding: 30px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .metric-item {
+            margin-bottom: 18px;
+        }
+        
+        .metric-item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .metric-value {
+            font-size: 28px;
+            font-weight: 900;
+            color: #F4A259;
+            line-height: 1.2;
+        }
+        
+        .metric-label {
+            font-size: 13px;
+            font-weight: 700;
+            color: #FFFFFF;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 6px;
+            opacity: 0.9;
+        }
+        
+        .key-focus {
+            background: rgba(193, 80, 46, 0.2);
+            border-left: 6px solid #C1502E;
+            padding: 25px;
+            margin-top: 30px;
+        }
+        
+        .focus-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #F4A259;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        
+        .focus-text {
+            font-size: 16px;
+            font-weight: 400;
+            color: #FFFFFF;
+            line-height: 1.5;
+        }
+        
+        .footer {
+            position: absolute;
+            bottom: 30px;
+            left: 60px;
+            right: 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1;
+        }
+        
+        .footer-left {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .footer-right {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+            text-align: right;
+        }
+        
+        .data-source {
+            font-weight: 700;
+            color: #F4A259;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="content-left">
+            <div class="accent-bar"></div>
+            <h1 class="main-title">Input Use Efficiency & Climate Vulnerability in African Agriculture</h1>
+            <p class="subtitle">Data-Driven Policy Analysis for Targeted Interventions</p>
+        </div>
+        
+        <div class="content-right">
+            <div class="metrics-box">
+                <div class="metric-item">
+                    <div class="metric-value">147,384</div>
+                    <div class="metric-label">Farmer Survey Records</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">8</div>
+                    <div class="metric-label">African Countries</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">89</div>
+                    <div class="metric-label">Regions Analyzed</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">2010-2018</div>
+                    <div class="metric-label">Data Period</div>
+                </div>
+            </div>
+            
+            <div class="key-focus">
+                <div class="focus-label">Two Critical Questions</div>
+                <div class="focus-text">How effectively are smallholders converting inputs into output? How exposed are regions to climate-driven yield variability?</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div class="footer-left">
+                <span class="data-source">Data Source:</span> GROW-Africa LSMS Database | GPS-Measured Yields
+            </div>
+            <div class="footer-right">
+                Agricultural Policy Analysis Team | November 2025
+            </div>
+        </div>
+    </div>
+</body>
+</html>

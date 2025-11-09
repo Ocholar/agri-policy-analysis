@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop-Specific Climate Vulnerability</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            padding: 50px 60px;
+        }
+        
+        .slide-header {
+            margin-bottom: 35px;
+        }
+        
+        .slide-title {
+            font-size: 40px;
+            font-weight: 900;
+            color: #2C5F2D;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+        
+        .slide-subtitle {
+            font-size: 16px;
+            font-weight: 400;
+            color: #4A4A4A;
+            line-height: 1.5;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+            flex: 1;
+        }
+        
+        .left-column {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .right-column {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .section-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #C1502E;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #2C5F2D;
+            margin-bottom: 18px;
+            line-height: 1.3;
+        }
+        
+        .vulnerability-table {
+            width: 100%;
+            margin-bottom: 25px;
+            font-size: 13px;
+        }
+        
+        .table-header {
+            display: grid;
+            grid-template-columns: 1.5fr 0.75fr 0.75fr;
+            gap: 12px;
+            padding: 12px 0;
+            border-bottom: 2px solid #2C5F2D;
+            font-weight: 700;
+            color: #2C5F2D;
+            margin-bottom: 10px;
+        }
+        
+        .table-row {
+            display: grid;
+            grid-template-columns: 1.5fr 0.75fr 0.75fr;
+            gap: 12px;
+            padding: 11px 0;
+            border-bottom: 1px solid #E0E0E0;
+            align-items: center;
+        }
+        
+        .table-row:last-child {
+            border-bottom: none;
+        }
+        
+        .crop-name {
+            font-weight: 700;
+            color: #2C5F2D;
+        }
+        
+        .crop-cv {
+            font-weight: 900;
+            color: #C1502E;
+            text-align: right;
+        }
+        
+        .crop-yield {
+            color: #4A4A4A;
+            text-align: right;
+        }
+        
+        .insight-box {
+            background: #F9F9F9;
+            padding: 20px;
+            border-left: 5px solid #F4A259;
+            font-size: 13px;
+            color: #4A4A4A;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+        
+        .insight-title {
+            font-weight: 700;
+            color: #2C5F2D;
+            margin-bottom: 10px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .highlight {
+            color: #C1502E;
+            font-weight: 700;
+        }
+        
+        .opportunity-box {
+            background: #F9F9F9;
+            padding: 18px;
+            border-left: 5px solid #2C5F2D;
+            font-size: 13px;
+            color: #4A4A4A;
+            line-height: 1.6;
+        }
+        
+        .opportunity-title {
+            font-weight: 700;
+            color: #2C5F2D;
+            margin-bottom: 10px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .policy-dilemma {
+            background: linear-gradient(135deg, #FFF9F0 0%, #F9F9F9 100%);
+            padding: 18px;
+            border-left: 5px solid #C1502E;
+            font-size: 13px;
+            color: #4A4A4A;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .dilemma-title {
+            font-weight: 700;
+            color: #C1502E;
+            margin-bottom: 10px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide-header">
+            <h1 class="slide-title">Crop-Specific Vulnerability: Cash Crops Face 3x Higher Risk</h1>
+            <p class="slide-subtitle">Different crops face vastly different climate risks, creating complex policy trade-offs</p>
+        </div>
+        
+        <div class="content-grid">
+            <div class="left-column">
+                <div class="section-label">Crop Group Climate Vulnerability Ranking</div>
+                
+                <div class="vulnerability-table">
+                    <div class="table-header">
+                        <div>Crop Group</div>
+                        <div style="text-align: right;">CV %</div>
+                        <div style="text-align: right;">Yield</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="crop-name">Cash Crops</div>
+                        <div class="crop-cv">300.2%</div>
+                        <div class="crop-yield">1.30 t/ha</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="crop-name">Vegetables</div>
+                        <div class="crop-cv">124.7%</div>
+                        <div class="crop-yield">2.45 t/ha</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="crop-name">Legumes</div>
+                        <div class="crop-cv">114.7%</div>
+                        <div class="crop-yield">0.65 t/ha</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="crop-name">Roots/Tubers</div>
+                        <div class="crop-cv">111.0%</div>
+                        <div class="crop-yield">5.05 t/ha</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="crop-name">Fruits</div>
+                        <div class="crop-cv">108.7%</div>
+                        <div class="crop-yield">3.89 t/ha</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="crop-name">Cereals</div>
+                        <div class="crop-cv">103.9%</div>
+                        <div class="crop-yield">1.23 t/ha</div>
+                    </div>
+                </div>
+                
+                <div class="policy-dilemma">
+                    <div class="dilemma-title">The Policy Dilemma</div>
+                    Cash crops (coffee, cocoa, cotton, sugar cane) face <span class="highlight">3x higher climate vulnerability</span> than cereals. Farmers need cash crops for income, but these crops are most vulnerable to climate shocks, threatening both food security and livelihoods.
+                </div>
+            </div>
+            
+            <div class="right-column">
+                <div class="insight-box">
+                    <div class="insight-title">Critical Finding</div>
+                    Cash crops face extreme yield variability (300.2% CV) while cereals are relatively stable (103.9% CV). This creates a compounded risk: when climate shocks occur, farmers lose both food security (cereals fail) AND income (cash crops fail).
+                </div>
+                
+                <div class="opportunity-box">
+                    <div class="opportunity-title">Resilience Opportunity</div>
+                    Roots/tubers combine high yields (5.05 ton/ha) with relatively low climate vulnerability (111% CV), making them an attractive option for climate-vulnerable regions seeking both productivity and stability. Strategic promotion of roots/tubers could reduce climate risk while maintaining income.
+                </div>
+                
+                <div class="insight-box">
+                    <div class="insight-title">Interaction Effect</div>
+                    Regions with high climate vulnerability (e.g., Jinja, Dosso) often rely on cash crops for income, creating <span class="highlight">compounded risk</span>. When climate shocks occur, farmers face simultaneous crop failures across food and income sources. This interaction effect requires specialized policy responses.
+                </div>
+                
+                <div class="opportunity-box">
+                    <div class="opportunity-title">Policy Implication</div>
+                    Climate risk management strategies must be crop-specific. Cash crop farmers require stronger insurance and diversification support, while cereal farmers benefit more from improved varieties and input access. One-size-fits-all approaches will fail.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

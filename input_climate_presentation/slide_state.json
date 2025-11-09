@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "title": "Understanding Input Use Efficiency and Climate Vulnerability",
+    "created": 1762724052.198145,
+    "last_updated": 1762724227.8406208,
+    "total_slides": 8
+  },
+  "slides": {
+    "slide_01_title": "edited",
+    "slide_02_questions": "edited",
+    "slide_03_efficiency": "edited",
+    "slide_04_vulnerability": "edited",
+    "slide_04_vulnerability_cont": "edited",
+    "slide_05_crops": "edited",
+    "slide_06_tradeoff": "edited",
+    "slide_07_recommendations": "edited"
+  },
+  "outline": [
+    {
+      "id": "slide_01_title",
+      "title": "Understanding Input Use Efficiency and Climate Vulnerability",
+      "summary": "Title slide introducing the analysis of two critical policy questions: input use efficiency and climate vulnerability in African agriculture, based on 147,384 farmer survey records across 8 countries.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_02_questions",
+      "title": "Two Interconnected Policy Challenges",
+      "summary": "Presents the two policy questions: (1) How effectively are smallholders converting inputs into output? (2) How exposed are regions to climate-driven yield variability? Shows how these challenges interact to create compounded risks.",
+      "image_plan": "/home/ubuntu/agri_policy_analysis/viz1_yield_by_region.png - Image 1 is a data visualization (bar chart) showing 'Average Crop Yield by Region', which directly supports the slide's theme of data-driven insights and identified gaps in productivity.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_03_efficiency",
+      "title": "Input Use Efficiency: Crop Performance Reveals 5x Productivity Gap",
+      "summary": "Analyzes crop group performance showing roots/tubers achieve 5.05 ton/ha while cereals achieve only 1.23 ton/ha, revealing massive untapped productivity potential through crop diversification or improved management.",
+      "image_plan": "/home/ubuntu/upload/search_images/knV6UlGr5ULK.jpg - Image 3 shows a group of farmers working in a field, representing the smallholder farmers and the integrated strategy targeting them.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_04_vulnerability",
+      "title": "Climate Vulnerability Hotspots: Top 5 Regions",
+      "summary": "Identifies the top 5 most vulnerable regions with extreme climate risk (CV > 230%), concentrated in Uganda and Niger. Presents geographic patterns showing 7 of top 15 most vulnerable regions are in Uganda, reflecting Lake Victoria basin rainfall variability and Sahel climate instability.",
+      "image_plan": "/home/ubuntu/upload/search_images/XiKf6iisV3ZQ.jpg - Image 5 explicitly shows climate-resilient crops (Sorghum, Millet, Sweet Potatoes, Amaranth), perfectly illustrating the content of Pillar 1: Climate-Resilient Seeds.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_04_vulnerability_cont",
+      "title": "Climate Vulnerability: Country & Risk Summary",
+      "summary": "Provides country-level climate vulnerability analysis showing Niger as most vulnerable (194.8% CV) and Guinea-Bissau as least vulnerable (92.5% CV). Summarizes risk statistics: 11 regions with CV > 200%, 4 regions with CV > 250%, affecting 50,000+ farmers in extreme vulnerability zones.",
+      "slide_template_key": "",
+      "image_plan": ""
+    },
+    {
+      "id": "slide_05_crops",
+      "title": "Crop-Specific Vulnerability: Cash Crops Face 3x Higher Risk",
+      "summary": "Reveals that cash crops face 300.2% CV compared to cereals at 103.9% CV, creating a policy dilemma where income-generating crops are most vulnerable to climate shocks.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_06_tradeoff",
+      "title": "The Double Burden: Low Efficiency + High Vulnerability",
+      "summary": "Demonstrates that low-efficiency regions often face highest climate risk, creating a compounded challenge. Scatter analysis shows most vulnerable regions cluster in low-yield, high-variability quadrant.",
+      "image_plan": "/home/ubuntu/upload/search_images/uOJa0PfJcCWJ.jpeg - Image 2 shows a farmer using a small-scale irrigation technique (watering can), which is a good visual representation of the intervention described in Pillar 3: Small-Scale Irrigation.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_07_recommendations",
+      "title": "Differentiated Intervention Strategy: Three Tiers of Regional Approach",
+      "summary": "Proposes three-tier regional classification (High Vulnerability/Low Efficiency, Moderate Risk, Low Risk) with differentiated strategies, budget allocation, and implementation timeline for effective policy targeting.",
+      "image_plan": "/home/ubuntu/upload/search_images/ddqD6PNUe1MH.webp; /home/ubuntu/upload/search_images/9Sj6elxAdoGx.jpg - Images 7 and 8 both show training and extension services in action—Image 7 shows agents reviewing documents, and Image 8 shows a farmer and agent examining crops. These directly support the theme of capacity building and training in Pillar 4.",
+      "slide_template_key": ""
+    }
+  ]
+}

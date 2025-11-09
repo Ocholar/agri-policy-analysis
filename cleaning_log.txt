@@ -1,0 +1,9 @@
+DATA CLEANING STEPS
+================================================================================
+
+• Removed 42,947 records with missing GPS-based yield or GPS area data
+• Filtered 1 plots with GPSArea_ha > 100 (likely measurement errors)
+• Removed 0 records with zero or negative yields
+• Removed 4,820 extreme yield outliers using IQR method (3x IQR) by crop type
+• Standardized crop names (title case, trimmed whitespace)
+• Merged with spatial lookup tables to add region and country names

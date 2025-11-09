@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pillar 3: Small-Scale Irrigation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            align-items: stretch;
+        }
+        
+        .slide-left {
+            flex: 0.55;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 60px;
+            background: #FFFFFF;
+        }
+        
+        .slide-right {
+            flex: 0.45;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .slide-right img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .vignette {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.25) 100%);
+            pointer-events: none;
+        }
+        
+        .pillar-badge {
+            display: inline-block;
+            background: #C1502E;
+            color: #FFFFFF;
+            padding: 8px 16px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+        
+        .slide-title {
+            font-size: 40px;
+            font-weight: 900;
+            color: #2C5F2D;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+        
+        .budget-block {
+            background: #F4A259;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-left: 6px solid #C1502E;
+        }
+        
+        .budget-amount {
+            font-size: 32px;
+            font-weight: 900;
+            color: #2C5F2D;
+            line-height: 1.1;
+        }
+        
+        .budget-label {
+            font-size: 13px;
+            font-weight: 700;
+            color: #2C5F2D;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 6px;
+        }
+        
+        .content-section {
+            margin-bottom: 25px;
+        }
+        
+        .section-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #C1502E;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #2C5F2D;
+            margin-bottom: 10px;
+        }
+        
+        .section-text {
+            font-size: 15px;
+            font-weight: 400;
+            color: #4A4A4A;
+            line-height: 1.6;
+        }
+        
+        .accent-line {
+            width: 40px;
+            height: 3px;
+            background: #F4A259;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide-left">
+            <div class="pillar-badge">Pillar 3</div>
+            <h1 class="slide-title">$2.0M Investment in Small-Scale Irrigation Stabilizes Yields and Boosts Income</h1>
+            
+            <div class="budget-block">
+                <div class="budget-amount">$2.0M</div>
+                <div class="budget-label">20% of Total Budget</div>
+            </div>
+            
+            <div class="content-section">
+                <div class="accent-line"></div>
+                <div class="section-label">Intervention</div>
+                <div class="section-text">Provision of simple, effective technologies including drip irrigation systems and treadle pumps to enable year-round production.</div>
+            </div>
+            
+            <div class="content-section">
+                <div class="section-label">Target</div>
+                <div class="section-text">10,000 farmers in high-variability regions with viable water access, prioritizing areas with seasonal rainfall patterns.</div>
+            </div>
+            
+            <div class="content-section">
+                <div class="section-label">Rationale</div>
+                <div class="section-text">Provides a direct buffer against rainfall inconsistency, stabilizing production and enabling high-value second-season cropping.</div>
+            </div>
+            
+            <div class="content-section">
+                <div class="section-label">Impact</div>
+                <div class="section-text">Transforms subsistence farming into profitable enterprises by turning climate risk into an economic opportunity.</div>
+            </div>
+        </div>
+        
+        <div class="slide-right">
+            <img src="/home/ubuntu/upload/search_images/uOJa0PfJcCWJ.jpeg" alt="Farmer using small-scale irrigation">
+            <div class="vignette"></div>
+        </div>
+    </div>
+</body>
+</html>

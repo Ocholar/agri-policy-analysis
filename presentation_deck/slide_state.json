@@ -1,0 +1,92 @@
+{
+  "project_info": {
+    "title": "A $10M Strategy for Agricultural Resilience and Productivity in Africa",
+    "created": 1762722072.8929117,
+    "last_updated": 1762722162.6921208,
+    "total_slides": 10
+  },
+  "slides": {
+    "slide_01_title": "edited",
+    "slide_02_challenge": "edited",
+    "slide_03_strategy": "edited",
+    "slide_04_pillar1": "edited",
+    "slide_05_pillar2": "edited",
+    "slide_06_pillar3": "edited",
+    "slide_07_pillar4": "edited",
+    "slide_08_outcomes": "edited",
+    "slide_09_conclusion": "edited",
+    "slide_10_qa": "edited"
+  },
+  "outline": [
+    {
+      "id": "slide_01_title",
+      "title": "A $10M Strategy for Agricultural Resilience and Productivity in Africa",
+      "summary": "Title slide introducing the data-driven investment strategy for 100,000 smallholder farmers across Africa, emphasizing the scale and impact of the initiative.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_02_challenge",
+      "title": "Data Reveals Three Critical Challenges to Smallholder Success",
+      "summary": "Presents key findings from GROW-Africa analysis: extreme climate vulnerability (Jinja 333% CV), significant yield gaps (cereals 1.49 ton/ha), and systematic measurement bias (31.1% discrepancy).",
+      "image_plan": "/home/ubuntu/agri_policy_analysis/viz1_yield_by_region.png - Image 1 is a data visualization (bar chart) showing 'Average Crop Yield by Region', which directly supports the slide's theme of data-driven insights and identified gaps in productivity.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_03_strategy",
+      "title": "Integrated $10M Strategy Targets 100,000 Farmers for Maximum Impact",
+      "summary": "Overview of the synergistic 4-pillar approach combining climate-resilient seeds, crop insurance, small-scale irrigation, and extension services to address interconnected challenges.",
+      "image_plan": "/home/ubuntu/upload/search_images/knV6UlGr5ULK.jpg - Image 3 shows a group of farmers working in a field, representing the smallholder farmers and the integrated strategy targeting them.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_04_pillar1",
+      "title": "$4.0M Investment in Climate-Resilient Seeds Directly Mitigates Extreme Risk",
+      "summary": "First pillar details: distribution of drought-tolerant varieties to 50,000 farmers in high-risk regions, addressing the 333% yield variability through the most scalable intervention.",
+      "image_plan": "/home/ubuntu/upload/search_images/XiKf6iisV3ZQ.jpg - Image 5 explicitly shows climate-resilient crops (Sorghum, Millet, Sweet Potatoes, Amaranth), perfectly illustrating the content of Pillar 1: Climate-Resilient Seeds.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_05_pillar2",
+      "title": "$2.5M to De-Risk Farmer Investment and Drive Technology Adoption",
+      "summary": "Second pillar details: index-based crop insurance subsidies for 15,000 farmers, breaking the cycle of risk aversion and enabling investment in improved technologies.",
+      "image_plan": "",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_06_pillar3",
+      "title": "$2.0M Investment in Small-Scale Irrigation Stabilizes Yields and Boosts Income",
+      "summary": "Third pillar details: drip irrigation and treadle pumps for 10,000 farmers, transforming climate risk into economic opportunity through production stabilization.",
+      "image_plan": "/home/ubuntu/upload/search_images/uOJa0PfJcCWJ.jpeg - Image 2 shows a farmer using a small-scale irrigation technique (watering can), which is a good visual representation of the intervention described in Pillar 3: Small-Scale Irrigation.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_07_pillar4",
+      "title": "$1.5M for Capacity Building Guarantees Long-Term Program Sustainability",
+      "summary": "Fourth pillar details: extension services and training for 25,000 farmers, ensuring technology adoption and building enduring local knowledge for lasting impact.",
+      "image_plan": "/home/ubuntu/upload/search_images/ddqD6PNUe1MH.webp; /home/ubuntu/upload/search_images/9Sj6elxAdoGx.jpg - Images 7 and 8 both show training and extension services in action—Image 7 shows agents reviewing documents, and Image 8 shows a farmer and agent examining crops. These directly support the theme of capacity building and training in Pillar 4.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_08_outcomes",
+      "title": "Clear, Measurable Outcomes: Transforming Livelihoods in Three Years",
+      "summary": "Expected results table showing 25-30% yield increase, 50% reduction in yield variability, 40% fewer food insecurity months, and 35% income growth within three years.",
+      "image_plan": "/home/ubuntu/upload/search_images/7fbpTVNh9n1u.jpg - Image 4 shows a farmer working in a dry, cracked field, which visually represents the challenges (yield variability, climate risk) and the positive outcomes (resilience, stability) the strategy aims to achieve.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_09_conclusion",
+      "title": "Strategic Investment for Maximum Impact",
+      "summary": "Summary of the targeted, integrated, and measurable strategy with clear call to action for immediate implementation to transform lives of 100,000 farmers.",
+      "image_plan": "/home/ubuntu/upload/search_images/W7z7wGegluMf.jpg - Image 6 shows a hand inspecting a healthy crop (rice/wheat) at sunset, symbolizing a successful harvest, growth, and the positive outcome of the strategic investment.",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_10_qa",
+      "title": "Questions & Discussion",
+      "summary": "Closing slide for Q&A session, providing contact information and thanking the audience for their attention and consideration.",
+      "image_plan": "",
+      "slide_template_key": ""
+    }
+  ]
+}

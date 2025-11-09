@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questions & Discussion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: linear-gradient(135deg, #2C5F2D 0%, #1f4620 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 80px 60px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .slide-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 400px;
+            height: 400px;
+            background: rgba(193, 80, 46, 0.1);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        
+        .slide-container::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 300px;
+            height: 300px;
+            background: rgba(244, 162, 89, 0.08);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        
+        .content-wrapper {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+        }
+        
+        .accent-bar-top {
+            width: 80px;
+            height: 4px;
+            background: #F4A259;
+            margin: 0 auto 40px;
+        }
+        
+        .main-title {
+            font-size: 64px;
+            font-weight: 900;
+            color: #FFFFFF;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .subtitle {
+            font-size: 24px;
+            font-weight: 400;
+            color: #F4A259;
+            line-height: 1.4;
+            margin-bottom: 60px;
+        }
+        
+        .divider {
+            width: 120px;
+            height: 2px;
+            background: rgba(244, 162, 89, 0.5);
+            margin: 0 auto 50px;
+        }
+        
+        .contact-section {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 40px;
+            border-left: 6px solid #C1502E;
+            margin-bottom: 40px;
+        }
+        
+        .contact-label {
+            font-size: 13px;
+            font-weight: 700;
+            color: #F4A259;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+        
+        .contact-info {
+            font-size: 18px;
+            font-weight: 400;
+            color: #FFFFFF;
+            line-height: 1.8;
+        }
+        
+        .contact-info strong {
+            font-weight: 700;
+            color: #F4A259;
+        }
+        
+        .cta-text {
+            font-size: 16px;
+            font-weight: 400;
+            color: #FFFFFF;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+        
+        .accent-bar-bottom {
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #C1502E 0%, #F4A259 100%);
+            margin: 50px auto 0;
+        }
+        
+        .footer-bar {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #2C5F2D 0%, #C1502E 50%, #F4A259 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="content-wrapper">
+            <div class="accent-bar-top"></div>
+            
+            <h1 class="main-title">Questions & Discussion</h1>
+            
+            <p class="subtitle">Thank you for your attention and consideration</p>
+            
+            <div class="divider"></div>
+            
+            <div class="contact-section">
+                <div class="contact-label">Presenter</div>
+                <div class="contact-info">
+                    <strong>Agricultural Policy Analysis Team</strong><br>
+                    Data-Driven Development Initiative<br>
+                    <br>
+                    <strong>Contact:</strong> analysis@agripolicy.org<br>
+                    <strong>Date:</strong> November 9, 2025
+                </div>
+            </div>
+            
+            <p class="cta-text">
+                We welcome your questions, feedback, and partnership opportunities to implement this transformative strategy for 100,000 smallholder farmers across Africa.
+            </p>
+            
+            <div class="accent-bar-bottom"></div>
+        </div>
+        
+        <div class="footer-bar"></div>
+    </div>
+</body>
+</html>

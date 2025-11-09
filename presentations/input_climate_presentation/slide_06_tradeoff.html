@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Double Burden: Efficiency vs Vulnerability</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            align-items: stretch;
+        }
+        
+        .slide-left {
+            flex: 0.5;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .slide-left img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .vignette {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.2) 100%);
+            pointer-events: none;
+        }
+        
+        .slide-right {
+            flex: 0.5;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 50px;
+            background: #FFFFFF;
+        }
+        
+        .accent-bar {
+            width: 60px;
+            height: 4px;
+            background: #C1502E;
+            margin-bottom: 20px;
+        }
+        
+        .slide-title {
+            font-size: 38px;
+            font-weight: 900;
+            color: #2C5F2D;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+        
+        .content-section {
+            margin-bottom: 25px;
+        }
+        
+        .section-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #C1502E;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        
+        .section-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #2C5F2D;
+            margin-bottom: 10px;
+        }
+        
+        .section-text {
+            font-size: 14px;
+            font-weight: 400;
+            color: #4A4A4A;
+            line-height: 1.6;
+        }
+        
+        .example-box {
+            background: #F9F9F9;
+            padding: 15px;
+            border-left: 4px solid #F4A259;
+            margin-bottom: 12px;
+            font-size: 13px;
+            color: #4A4A4A;
+            line-height: 1.5;
+        }
+        
+        .example-region {
+            font-weight: 700;
+            color: #C1502E;
+        }
+        
+        .highlight {
+            color: #C1502E;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide-left">
+            <img src="/home/ubuntu/agri_policy_analysis/viz6_efficiency_vulnerability_scatter.png" alt="Efficiency vs Vulnerability scatter plot">
+            <div class="vignette"></div>
+        </div>
+        
+        <div class="slide-right">
+            <div class="accent-bar"></div>
+            <h1 class="slide-title">The Double Burden: Low Efficiency + High Vulnerability</h1>
+            
+            <div class="content-section">
+                <div class="section-label">The Pattern</div>
+                <div class="section-text">
+                    Analysis of 89 regions reveals a concerning pattern: regions with lowest average yields often face highest climate vulnerability. The most vulnerable regions cluster in the lower-left quadrant of the efficiency-vulnerability scatter plot: <span class="highlight">low yields AND high variability</span>.
+                </div>
+            </div>
+            
+            <div class="content-section">
+                <div class="section-label">Examples of Double Burden</div>
+                <div class="example-box">
+                    <span class="example-region">Dosso, Niger:</span> 0.48 ton/ha (67.8% below average) + 271.7% CV (2x average vulnerability)
+                </div>
+                <div class="example-box">
+                    <span class="example-region">Pader, Uganda:</span> 0.62 ton/ha (58.4% below average) + 285.1% CV (2.1x average vulnerability)
+                </div>
+                <div class="example-box">
+                    <span class="example-region">Maradi, Niger:</span> 0.32 ton/ha (78.5% below average) + High CV region
+                </div>
+            </div>
+            
+            <div class="content-section">
+                <div class="section-label">Policy Implication</div>
+                <div class="section-text">
+                    This creates a <span class="highlight">poverty trap</span>. Farmers cannot invest in productivity improvements because climate risk is too high. Interventions must address both efficiency AND vulnerability simultaneously.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

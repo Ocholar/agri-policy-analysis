@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integrated Strategy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            align-items: stretch;
+        }
+        
+        .slide-left {
+            flex: 0.5;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .slide-left img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .vignette {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.3) 100%);
+            pointer-events: none;
+        }
+        
+        .slide-right {
+            flex: 0.5;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 60px;
+            background: #FFFFFF;
+        }
+        
+        .slide-title {
+            font-size: 36px;
+            font-weight: 900;
+            color: #2C5F2D;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+        
+        .strategy-point {
+            margin-bottom: 25px;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .strategy-point::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            width: 12px;
+            height: 12px;
+            background: #C1502E;
+            border-radius: 50%;
+        }
+        
+        .strategy-label {
+            font-size: 13px;
+            font-weight: 700;
+            color: #C1502E;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+        
+        .strategy-text {
+            font-size: 16px;
+            font-weight: 400;
+            color: #4A4A4A;
+            line-height: 1.6;
+        }
+        
+        .accent-bar {
+            width: 60px;
+            height: 4px;
+            background: #F4A259;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide-left">
+            <img src="/home/ubuntu/agri_policy_analysis/slide1_hero.jpg" alt="Farmers working together in field">
+            <div class="vignette"></div>
+        </div>
+        
+        <div class="slide-right">
+            <div class="accent-bar"></div>
+            <h1 class="slide-title">Integrated $10M Strategy Targets 100,000 Farmers</h1>
+            
+            <div class="strategy-point">
+                <div class="strategy-label">Goal</div>
+                <div class="strategy-text">Enhance agricultural productivity and climate resilience for 100,000 smallholder farmers over a three-year horizon.</div>
+            </div>
+            
+            <div class="strategy-point">
+                <div class="strategy-label">Methodology</div>
+                <div class="strategy-text">A synergistic system of four interconnected pillars, where each component amplifies the others' effectiveness.</div>
+            </div>
+            
+            <div class="strategy-point">
+                <div class="strategy-label">Focus</div>
+                <div class="strategy-text">Targeted interventions in high-risk, high-potential regions including Uganda, Niger, Ethiopia, and Malawi.</div>
+            </div>
+            
+            <div class="strategy-point">
+                <div class="strategy-label">Budget Allocation</div>
+                <div class="strategy-text">Strategically weighted to address the most pressing, data-identified needs across four complementary pillars.</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

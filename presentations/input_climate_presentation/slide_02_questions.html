@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two Interconnected Policy Questions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            padding: 50px 60px;
+        }
+        
+        .slide-header {
+            margin-bottom: 40px;
+        }
+        
+        .slide-title {
+            font-size: 40px;
+            font-weight: 900;
+            color: #2C5F2D;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+        
+        .slide-subtitle {
+            font-size: 16px;
+            font-weight: 400;
+            color: #4A4A4A;
+            line-height: 1.5;
+        }
+        
+        .questions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 35px;
+            flex: 1;
+        }
+        
+        .question-box {
+            padding: 30px;
+            border-left: 6px solid;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .question-box.efficiency {
+            border-left-color: #2C5F2D;
+            background: #F9F9F9;
+        }
+        
+        .question-box.vulnerability {
+            border-left-color: #C1502E;
+            background: #F9F9F9;
+        }
+        
+        .question-number {
+            font-size: 48px;
+            font-weight: 900;
+            color: #F4A259;
+            opacity: 0.3;
+            margin-bottom: 10px;
+            line-height: 1;
+        }
+        
+        .question-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #2C5F2D;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .question-box.vulnerability .question-title {
+            color: #C1502E;
+        }
+        
+        .question-main {
+            font-size: 18px;
+            font-weight: 700;
+            color: #2C5F2D;
+            line-height: 1.4;
+            margin-bottom: 20px;
+        }
+        
+        .question-box.vulnerability .question-main {
+            color: #C1502E;
+        }
+        
+        .question-subpoints {
+            font-size: 14px;
+            font-weight: 400;
+            color: #4A4A4A;
+            line-height: 1.6;
+        }
+        
+        .subpoint {
+            margin-bottom: 12px;
+            padding-left: 15px;
+            border-left: 2px solid #F4A259;
+        }
+        
+        .subpoint:last-child {
+            margin-bottom: 0;
+        }
+        
+        .interconnection-box {
+            background: linear-gradient(135deg, #2C5F2D 0%, #C1502E 100%);
+            color: #FFFFFF;
+            padding: 30px;
+            border-radius: 0;
+        }
+        
+        .interconnection-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #F4A259;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+        
+        .interconnection-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #FFFFFF;
+            margin-bottom: 12px;
+        }
+        
+        .interconnection-text {
+            font-size: 15px;
+            font-weight: 400;
+            color: #FFFFFF;
+            line-height: 1.6;
+        }
+        
+        .highlight {
+            color: #F4A259;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide-header">
+            <h1 class="slide-title">Two Interconnected Policy Challenges</h1>
+            <p class="slide-subtitle">Understanding how input use efficiency and climate vulnerability interact to shape agricultural outcomes</p>
+        </div>
+        
+        <div class="questions-grid">
+            <div class="question-box efficiency">
+                <div class="question-number">1</div>
+                <div class="question-title">Input Use Efficiency</div>
+                <div class="question-main">How effectively are African smallholders converting inputs into agricultural output?</div>
+                <div class="question-subpoints">
+                    <div class="subpoint">What crop types and regions demonstrate highest productivity per hectare?</div>
+                    <div class="subpoint">Where are the greatest opportunities for yield improvement through better input management?</div>
+                    <div class="subpoint">How do plot size, crop choice, and regional factors influence productivity?</div>
+                </div>
+            </div>
+            
+            <div class="question-box vulnerability">
+                <div class="question-number">2</div>
+                <div class="question-title">Climate Vulnerability</div>
+                <div class="question-main">How exposed are different regions and crop types to climate-driven yield variability?</div>
+                <div class="question-subpoints">
+                    <div class="subpoint">Which regions face extreme climate risk that threatens farmer livelihoods?</div>
+                    <div class="subpoint">How does yield unpredictability prevent farmers from investing in improvements?</div>
+                    <div class="subpoint">Which crops are most resilient to climate shocks?</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="interconnection-box">
+            <div class="interconnection-label">The Critical Connection</div>
+            <div class="interconnection-title">These Questions Are Interconnected, Creating Compounded Risk</div>
+            <div class="interconnection-text">
+                Regions with <span class="highlight">low input use efficiency</span> often face <span class="highlight">high climate vulnerability</span>, creating a double burden. Farmers achieve low yields AND face unpredictable harvests. This prevents investment in productivity improvements because climate risk is too high. Effective policy must address both challenges simultaneously.
+            </div>
+        </div>
+    </div>
+</body>
+</html>

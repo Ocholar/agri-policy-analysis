@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Measurable Outcomes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            align-items: stretch;
+        }
+        
+        .slide-left {
+            flex: 0.45;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .slide-left img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .vignette {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center, transparent 20%, rgba(0, 0, 0, 0.25) 100%);
+            pointer-events: none;
+        }
+        
+        .slide-right {
+            flex: 0.55;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 60px;
+            background: #FFFFFF;
+        }
+        
+        .slide-title {
+            font-size: 36px;
+            font-weight: 900;
+            color: #2C5F2D;
+            line-height: 1.2;
+            margin-bottom: 10px;
+        }
+        
+        .slide-subtitle {
+            font-size: 15px;
+            font-weight: 400;
+            color: #4A4A4A;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+        
+        .accent-bar {
+            width: 60px;
+            height: 4px;
+            background: #F4A259;
+            margin-bottom: 20px;
+        }
+        
+        .outcomes-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .outcomes-table tr {
+            border-bottom: 1px solid #E0E0E0;
+        }
+        
+        .outcomes-table tr:last-child {
+            border-bottom: none;
+        }
+        
+        .outcomes-table td {
+            padding: 18px 0;
+            vertical-align: top;
+        }
+        
+        .outcome-metric {
+            width: 30%;
+            font-size: 32px;
+            font-weight: 900;
+            color: #C1502E;
+            line-height: 1.2;
+        }
+        
+        .outcome-label {
+            width: 35%;
+            font-size: 14px;
+            font-weight: 700;
+            color: #2C5F2D;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            line-height: 1.4;
+        }
+        
+        .outcome-description {
+            width: 35%;
+            font-size: 14px;
+            font-weight: 400;
+            color: #4A4A4A;
+            line-height: 1.5;
+        }
+        
+        .footer-note {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #E0E0E0;
+            font-size: 13px;
+            color: #999999;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide-left">
+            <img src="/home/ubuntu/upload/search_images/7fbpTVNh9n1u.jpg" alt="Farmer in field representing agricultural transformation">
+            <div class="vignette"></div>
+        </div>
+        
+        <div class="slide-right">
+            <div class="accent-bar"></div>
+            <h1 class="slide-title">Clear, Measurable Outcomes</h1>
+            <p class="slide-subtitle">Transforming Livelihoods in Three Years</p>
+            
+            <table class="outcomes-table">
+                <tr>
+                    <td class="outcome-metric">25-30%</td>
+                    <td class="outcome-label">Yield Improvement</td>
+                    <td class="outcome-description">Increase in cereal yields through improved varieties and practices</td>
+                </tr>
+                <tr>
+                    <td class="outcome-metric">50%</td>
+                    <td class="outcome-label">Climate Resilience</td>
+                    <td class="outcome-description">Reduction in yield variability (CV) through diversified strategies</td>
+                </tr>
+                <tr>
+                    <td class="outcome-metric">40%</td>
+                    <td class="outcome-label">Food Security</td>
+                    <td class="outcome-description">Fewer 'hungry months' through stable, improved production</td>
+                </tr>
+                <tr>
+                    <td class="outcome-metric">35%</td>
+                    <td class="outcome-label">Income Growth</td>
+                    <td class="outcome-description">Increase in agricultural income through productivity gains</td>
+                </tr>
+            </table>
+            
+            <div class="footer-note">
+                Targets are based on GROW-Africa data analysis and comparable agricultural development programs across Africa. Progress will be tracked through robust Monitoring and Evaluation systems using GPS-based measurements and farmer surveys.
+            </div>
+        </div>
+    </div>
+</body>
+</html>

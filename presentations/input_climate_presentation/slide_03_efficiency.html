@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Use Efficiency: Crop Performance</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            align-items: stretch;
+        }
+        
+        .slide-left {
+            flex: 0.55;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 50px;
+            background: #FFFFFF;
+        }
+        
+        .slide-right {
+            flex: 0.45;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .slide-right img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .vignette {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.25) 100%);
+            pointer-events: none;
+        }
+        
+        .accent-bar {
+            width: 60px;
+            height: 4px;
+            background: #C1502E;
+            margin-bottom: 20px;
+        }
+        
+        .slide-title {
+            font-size: 38px;
+            font-weight: 900;
+            color: #2C5F2D;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+        
+        .key-finding {
+            background: #F4A259;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-left: 6px solid #C1502E;
+        }
+        
+        .finding-value {
+            font-size: 32px;
+            font-weight: 900;
+            color: #2C5F2D;
+            line-height: 1.1;
+        }
+        
+        .finding-label {
+            font-size: 13px;
+            font-weight: 700;
+            color: #2C5F2D;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 6px;
+        }
+        
+        .efficiency-table {
+            width: 100%;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+        
+        .table-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #E0E0E0;
+            align-items: center;
+        }
+        
+        .table-row:last-child {
+            border-bottom: none;
+        }
+        
+        .crop-name {
+            font-weight: 700;
+            color: #2C5F2D;
+            flex: 0.5;
+        }
+        
+        .crop-yield {
+            font-weight: 900;
+            color: #C1502E;
+            text-align: right;
+            flex: 0.25;
+        }
+        
+        .crop-rank {
+            color: #4A4A4A;
+            text-align: right;
+            flex: 0.25;
+        }
+        
+        .insight-box {
+            background: #F9F9F9;
+            padding: 18px;
+            border-left: 4px solid #F4A259;
+            font-size: 14px;
+            color: #4A4A4A;
+            line-height: 1.6;
+        }
+        
+        .highlight {
+            color: #C1502E;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide-left">
+            <div class="accent-bar"></div>
+            <h1 class="slide-title">Input Use Efficiency: Crop Performance Reveals 5x Productivity Gap</h1>
+            
+            <div class="key-finding">
+                <div class="finding-value">5.05 vs 1.23 ton/ha</div>
+                <div class="finding-label">Roots/Tubers vs Cereals Yield Gap</div>
+            </div>
+            
+            <div class="efficiency-table">
+                <div class="table-row">
+                    <div class="crop-name">Roots/Tubers</div>
+                    <div class="crop-yield">5.05</div>
+                    <div class="crop-rank">Highest</div>
+                </div>
+                <div class="table-row">
+                    <div class="crop-name">Fruits</div>
+                    <div class="crop-yield">3.89</div>
+                    <div class="crop-rank">2nd</div>
+                </div>
+                <div class="table-row">
+                    <div class="crop-name">Vegetables</div>
+                    <div class="crop-yield">2.45</div>
+                    <div class="crop-rank">3rd</div>
+                </div>
+                <div class="table-row">
+                    <div class="crop-name">Cereals</div>
+                    <div class="crop-yield">1.23</div>
+                    <div class="crop-rank">Lowest (78% of plots)</div>
+                </div>
+            </div>
+            
+            <div class="insight-box">
+                Cereals dominate African farming (78% of plots) but achieve only 1.23 ton/ha, while roots/tubers achieve 5.05 ton/ha on the same land. This <span class="highlight">4.1x difference</span> suggests massive untapped productivity potential through crop diversification or improved cereal management.
+            </div>
+        </div>
+        
+        <div class="slide-right">
+            <img src="/home/ubuntu/upload/search_images/knV6UlGr5ULK.jpg" alt="Farmers working in field representing smallholder agriculture">
+            <div class="vignette"></div>
+        </div>
+    </div>
+</body>
+</html>

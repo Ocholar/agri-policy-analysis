@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pillar 2: Crop Insurance</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #FFFFFF;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            padding: 40px;
+        }
+        
+        .slide-header {
+            margin-bottom: 25px;
+        }
+        
+        .budget-badge {
+            display: inline-block;
+            background: #C1502E;
+            color: #FFFFFF;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+        
+        .slide-title {
+            font-size: 40px;
+            font-weight: 900;
+            color: #2C5F2D;
+            line-height: 1.2;
+            margin-bottom: 10px;
+        }
+        
+        .slide-subtitle {
+            font-size: 16px;
+            font-weight: 400;
+            color: #4A4A4A;
+            line-height: 1.4;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            flex: 1;
+        }
+        
+        .content-section {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        
+        .section-number {
+            width: 36px;
+            height: 36px;
+            background: #F4A259;
+            color: #FFFFFF;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: 700;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+        
+        .section-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #2C5F2D;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .section-divider {
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, #C1502E 0%, transparent 100%);
+            margin-bottom: 12px;
+        }
+        
+        .section-content {
+            font-size: 14px;
+            font-weight: 400;
+            color: #4A4A4A;
+            line-height: 1.6;
+        }
+        
+        .highlight {
+            color: #C1502E;
+            font-weight: 700;
+        }
+        
+        .metric-box {
+            background: #F9F9F9;
+            border-left: 5px solid #C1502E;
+            padding: 15px;
+            margin-top: 12px;
+        }
+        
+        .metric-value {
+            font-size: 24px;
+            font-weight: 900;
+            color: #C1502E;
+            line-height: 1.2;
+        }
+        
+        .metric-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #2C5F2D;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: 6px;
+        }
+        
+        .footer-bar {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid #E0E0E0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .footer-text {
+            font-size: 12px;
+            color: #999999;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide-header">
+            <div class="budget-badge">Pillar 2: $2.5M (25% of Budget)</div>
+            <h1 class="slide-title">De-Risk Farmer Investment and Drive Technology Adoption</h1>
+            <p class="slide-subtitle">Index-based crop insurance breaks the cycle of risk aversion, empowering farmers to invest in improved seeds and practices</p>
+        </div>
+        
+        <div class="content-grid">
+            <div class="content-section">
+                <div class="section-header">
+                    <div class="section-number">1</div>
+                    <div class="section-title">Intervention</div>
+                </div>
+                <div class="section-divider"></div>
+                <div class="section-content">
+                    We will subsidize <span class="highlight">index-based crop insurance</span> for <span class="highlight">15,000 farmers</span> in our top-tier vulnerability hotspots: Jinja and Mayuge (Uganda), Dosso (Niger), and Pader (Uganda).
+                </div>
+                <div class="metric-box">
+                    <div class="metric-value">15,000</div>
+                    <div class="metric-label">Farmers Protected</div>
+                </div>
+            </div>
+            
+            <div class="content-section">
+                <div class="section-header">
+                    <div class="section-number">2</div>
+                    <div class="section-title">Mechanism</div>
+                </div>
+                <div class="section-divider"></div>
+                <div class="section-content">
+                    Payouts are triggered by <span class="highlight">independent, verified data</span> such as satellite-measured rainfall, not individual farm visits. This approach is transparent, scalable, and avoids high administrative costs.
+                </div>
+            </div>
+            
+            <div class="content-section">
+                <div class="section-header">
+                    <div class="section-number">3</div>
+                    <div class="section-title">Rationale</div>
+                </div>
+                <div class="section-divider"></div>
+                <div class="section-content">
+                    Fear of climate-induced crop failure prevents farmers from investing in better seeds and fertilizers. Insurance <span class="highlight">breaks this cycle of risk aversion</span>, empowering farmers to adopt the technologies we are promoting through Pillar 1.
+                </div>
+            </div>
+            
+            <div class="content-section">
+                <div class="section-header">
+                    <div class="section-number">4</div>
+                    <div class="section-title">Impact</div>
+                </div>
+                <div class="section-divider"></div>
+                <div class="section-content">
+                    Insurance protects the farmer's livelihood and ensures program sustainability. By de-risking investment, we enable adoption of climate-resilient seeds and improved practices, creating a virtuous cycle of resilience and productivity.
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bar">
+            <div class="footer-text">Target Regions: Jinja, Mayuge, Pader (Uganda); Dosso (Niger) — Areas with CV > 250%</div>
+            <div class="footer-text">Premium Subsidy: 50% for 3-year pilot period</div>
+        </div>
+    </div>
+</body>
+</html>
